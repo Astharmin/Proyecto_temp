@@ -6,9 +6,8 @@ from typing import Optional
 
 class ConvertidorTemperatura:
 
-    # Constantes de la clase
     TITULO = "🌡️ CONVERTIDOR DE TEMPERATURAS 🌡️"
-    VERSION = "1.0.0"
+    VERSION = "1.5.0"
 
     def __init__(self):
         self.historial = []
@@ -26,7 +25,6 @@ class ConvertidorTemperatura:
         return (valor - 32) / 1.8
 
     def animacion_salida(self, vueltas: int = 2):
-        """Animación mejorada para la salida"""
         mensajes = [
             "🔄 Procesando",
             "⚙️  Cerrando",
@@ -42,7 +40,7 @@ class ConvertidorTemperatura:
 
         mensaje_final = "\n✨ ¡Gracias por usar el convertidor! ✨\n"
         mensaje_final += "╔════════════════════════════════╗\n"
-        mensaje_final += "║  El que lo lee es muy gei 😉  ║\n"
+        mensaje_final += "║  El que lo lee es muy gei 😉   ║\n"
         mensaje_final += "╚════════════════════════════════╝\n"
 
         sys.stdout.write(f"\r{mensaje_final}")
@@ -62,18 +60,18 @@ class ConvertidorTemperatura:
     def mostrar_titulo(self):
         self.clear()
         print("╔" + "═" * 50 + "╗")
-        print(f"║{self.TITULO.center(50)}║")
-        print(f"║{'Versión ' + self.VERSION.center(48)}║")
+        print(f"║{self.TITULO.center(52)}║")
+        print(f"║{'Versión'+self.VERSION.center(43)}║")
         print("╚" + "═" * 50 + "╝")
         print()
 
     def mostrar_menu(self) -> int:
         print("🔹 MENÚ PRINCIPAL:")
         print("╔════════════════════════════════════╗")
-        print("║  1. 🌡️  Celsius → Fahrenheit       ║")
-        print("║  2. 🌡️  Fahrenheit → Celsius       ║")
-        print("║  3. 📊 Ver historial                ║")
-        print("║  4. ❌ Salir                        ║")
+        print("║  1. 🌡️ Celsius → Fahrenheit         ║")
+        print("║  2. 🌡️ Fahrenheit → Celsius         ║")
+        print("║  3. 📊 Ver historial               ║")
+        print("║  4. ❌ Salir                       ║")
         print("╚════════════════════════════════════╝")
         print()
 

@@ -40,7 +40,7 @@ class ConvertidorTemperatura:
 
         mensaje_final = "\n✨ ¡Gracias por usar el convertidor! ✨\n"
         mensaje_final += "╔════════════════════════════════╗\n"
-        mensaje_final += "║  El que lo lee es muy gei 😉   ║\n"
+        mensaje_final += "║  El que lo lee es gei 😎       ║\n"
         mensaje_final += "╚════════════════════════════════╝\n"
 
         sys.stdout.write(f"\r{mensaje_final}")

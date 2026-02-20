@@ -33,10 +33,10 @@ class ConvertidorTemperatura:
 
         for vuelta in range(vueltas):
             for i, mensaje in enumerate(mensajes):
-                puntos = "." * ((i + vuelta) % 4)
+                puntos = "." * ((i + vuelta) % 3)
                 sys.stdout.write(f"\r{mensaje}{puntos:<4}")
                 sys.stdout.flush()
-                time.sleep(0.3)
+                time.sleep(0.5)
 
         mensaje_final = "\n✨ ¡Gracias por usar el convertidor! ✨\n"
         mensaje_final += "╔════════════════════════════════╗\n"
